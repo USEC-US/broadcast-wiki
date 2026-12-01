@@ -1,6 +1,6 @@
 ---
 title: Trang Chủ
-description: Trang web chính thức của Ban Production, CLB Thể thao Điện tử, Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM.
+description: Trang web chính thức của ban Kỹ Thuật, CLB Thể thao Điện tử, Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM.
 published: true
 date: 2026-01-19T19:28:09.249Z
 tags:
